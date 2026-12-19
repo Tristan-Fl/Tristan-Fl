@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👋 Bonjour, je suis Tristan Flogny
 
-<!--
-**Tristan-Fl/Tristan-Fl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeur web freelance basé à Tours (Indre-et-Loire), étudiant à SUPINFO.
 
-Here are some ideas to get you started:
+Je crée des sites WordPress et des applications web sur mesure pour les indépendants, artisans et petites entreprises de Tours et de Touraine.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Mon site : [Développeur freelance à Tours – Tristan Flogny](https://developpeur-freelance-tours.me)
+
+### 🛠️ Ce que j'utilise
+- WordPress, PHP, MySQL
+- HTML, CSS, JavaScript
+- SEO technique (Yoast, Search Console)
+
+### 📫 Me contacter
+Via la page [Contact](https://developpeur-freelance-tours.me/contact/) de mon site.
